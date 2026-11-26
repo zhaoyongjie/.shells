@@ -31,7 +31,7 @@
       "WebFetch"
     ]
   },
-  "model": "sonnet",
+  "model": "fable",
   "enabledPlugins": {
     "clangd-lsp@claude-plugins-official": true,
     "pyright-lsp@claude-plugins-official": true,
@@ -46,13 +46,13 @@
   },
   "effortLevel": "medium",
   "modelSettings": {
-    "claude-fable-5-1": {
-      "effortLevel": "low"
-    },
     "claude-opus-5-5": {
       "effortLevel": "low"
     },
     "claude-sonnet-5-5": {
+      "effortLevel": "low"
+    },
+    "claude-fable-5-2": {
       "effortLevel": "low"
     }
   },
